@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm Dheeraj
+# 👋 Hey, I'm Dheeraj Sivakumar
 
 ### Founder & CEO @ XAGI Labs
 
