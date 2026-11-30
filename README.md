@@ -4,12 +4,12 @@
 
 ### Founder & CEO @ XAGI Labs
 
-**Building the accountability layer for autonomous AI.**
+**Building the control layer for AI agents.**
 
 <br/>
 
 [![XAGI Labs](https://img.shields.io/badge/XAGI%20Labs-000000?style=for-the-badge&logo=probot&logoColor=white)](https://xagilab.com)
-[![MELRA](https://img.shields.io/badge/MELRA-Agent%20Kernel-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XAGI-Lab/melra)
+[![MELRA](https://img.shields.io/badge/MELRA-Open%20Source-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XAGI-Lab/melra)
 [![GitHub](https://img.shields.io/badge/GitHub-dhe--eraj--s-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhe-eraj-s)
 
 <br/>
@@ -28,13 +28,13 @@ Builder by obsession.
 Currently trying to make autonomous AI slightly less terrifying.
 ```
 
-I'm **Dheeraj**, Founder & CEO of **XAGI Labs**, a frontier AI research lab building the infrastructure that lets companies give AI agents real power without giving up control or accountability.
+I'm **Dheeraj**, Founder & CEO of **XAGI Labs**, an AI research lab building the control layer for AI agents: what they may do, what they did, and how they recover.
 
 We are working on a pretty important problem:
 
 > 🔐 **What is this AI allowed to do?**  
 > 📜 **What did it actually do?**  
-> 📊 **How much autonomy should we trust it with next time?**
+> 🔁 **How does it recover when something goes wrong?**
 
 Because giving an AI browser access, terminals, APIs, company databases and money while relying on:
 
@@ -50,46 +50,15 @@ Because giving an AI browser access, terminals, APIs, company databases and mone
 
 ## 🧠 XAGI Labs
 
-**XAGI Labs is building the accountability layer for autonomous AI.**
+**XAGI Labs is an AI research lab building the control layer for AI agents: what they may do, what they did, and how they recover.**
 
-We sit between AI agents and the real systems they interact with.
+We sit between an agent's decision and its effect on the real world.
 
 ```text
-                ┌──────────────────┐
-                │     AI AGENT     │
-                └────────┬─────────┘
-                         │
-                         ▼
-        ┌─────────────────────────────────┐
-        │            XAGI LAYER           │
-        │                                 │
-        │  🔐 Permissions                 │
-        │  🛡️ Policies                    │
-        │  ⚙️ Execution Controls          │
-        │  🧠 Context & Memory             │
-        │  📜 Evidence                     │
-        │  📊 Trust / Autonomy Rating      │
-        └───────────────┬─────────────────┘
-                        │
-                        ▼
-        ┌─────────────────────────────────┐
-        │         REAL SYSTEMS            │
-        │                                 │
-        │ APIs • Browsers • Files         │
-        │ Databases • Cloud • Payments    │
-        │ Enterprise Software • Devices   │
-        └─────────────────────────────────┘
+agent decides → policy check → human approval (if risky) → run once → verified result → receipt
 ```
 
-The goal:
-
-> **Give AI more autonomy without giving up accountability.**
-
-Or, in a slightly more human analogy:
-
-### A CIBIL score for AI.
-
-The **limit, the record and the rating** for autonomous systems.
+> **Control beyond intelligence.**
 
 🌐 **Website:** [xagilab.com](https://xagilab.com)
 
@@ -97,41 +66,16 @@ The **limit, the record and the rating** for autonomous systems.
 
 ## ⚙️ MELRA
 
-### Kernel infrastructure for AI agents.
+### Open-source execution layer between an agent's decision and its effect.
 
-**MELRA** is part of our research into the execution layer underneath autonomous agents.
-
-Instead of letting every agent directly poke around the operating system like an unsupervised intern with root access, MELRA provides infrastructure through which agents can interact with capabilities and systems.
-
-Some of the areas we're working on include:
-
-- 🧠 Persistent memory
-- 🔎 Context retrieval
-- ⚙️ Agent execution
-- 🛠️ Tool invocation
-- 🔐 Permissions
-- 🧩 Multi-agent workflows
-- 📜 Execution evidence
-- 🖥️ Computer and system interaction
-
-Think:
-
-```text
-Traditional Computer
-
-Application
-    ↓
-Operating System
-    ↓
-Hardware
-```
+**MELRA** checks every agent action against policy, holds risky ones for a person's approval, verifies the result against evidence, and keeps a hash-linked receipt of everything that ran.
 
 ```text
 Agentic Computer
 
 AI Agent
     ↓
-MELRA
+MELRA  (policy · approval · verification · receipt)
     ↓
 Tools / Systems / Computer
 ```
@@ -144,29 +88,17 @@ Tools / Systems / Computer
 
 ---
 
-## 📊 TRUSCOR
+## 🤝 Bhai
 
-Another part of our work asks a different question:
+### A personal AI agent that shows its work.
 
-### How do you measure whether an AI agent deserves more autonomy?
+On WhatsApp, Telegram and email, Bhai books the flight, chases the refund and fills the form. Its sends go through MELRA, which checks for proof before Bhai calls them done.
 
-TRUSCOR explores operational trust scoring for autonomous systems.
+<div align="center">
 
-Rather than simply asking:
+[![Bhai](https://img.shields.io/badge/Bhai-Get%20early%20access-FF6B35?style=for-the-badge)](https://bhai.xagilab.com/)
 
-```text
-"How intelligent is this model?"
-```
-
-we care about:
-
-```text
-"How safely and reliably does this system behave when it can actually do things?"
-```
-
-Because intelligence and trustworthiness are very much not the same variable.
-
-Human history has already run that benchmark extensively.
+</div>
 
 ---
 
@@ -234,7 +166,7 @@ One of my earliest products was **Call Chat**, a privacy-focused messaging platf
 
 It eventually reached:
 
-### 50,000+ users
+### 100,000+ users
 
 The idea was simple:
 
@@ -498,8 +430,10 @@ A universally respected software-development lifecycle.
 <div align="center">
 
 [![XAGI Labs](https://img.shields.io/badge/XAGI%20Labs-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xagilab.com)
+[![Website](https://img.shields.io/badge/Website-dhe--eraj--s.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhe-eraj-s.github.io)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6633--7541-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6633-7541)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dheeraj-s-307068359/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dheeraj-s-/)
 [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Dhe_eraj_s)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/dhee.raj_s/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/dhe_eraj_s/)
@@ -548,8 +482,8 @@ class Dheeraj:
             "Robotics"
         ]
         self.current_mission = (
-            "Give AI more autonomy "
-            "without giving up accountability."
+            "Control beyond intelligence: what AI agents may do, "
+            "what they did, and how they recover."
         )
         self.sleep_schedule = None
 
@@ -566,9 +500,9 @@ class Dheeraj:
 
 <div align="center">
 
-# Where intelligence meets accountability.
+# Control beyond intelligence.
 
-### Building toward a world where AI can have more autonomy without humans giving up accountability.
+### Building the control layer for AI agents.
 
 <br/>
 
